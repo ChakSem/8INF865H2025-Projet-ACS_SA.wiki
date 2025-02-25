@@ -1,17 +1,17 @@
-1. Informations sur l'environnement et l'application
+#** 1. Informations sur l'environnement et l'application**
 
-Appareil utilisé : Samsung Galaxy S10+
+*Appareil utilisé : Samsung Galaxy S10+*
 - Version d'Android testée : Android 12 (One UI 4.1)
 - Taille d’écran cible : 6.4 pouces
 
-Appareil utilisé : Samsung Galaxy S21
+*Appareil utilisé : Samsung Galaxy S21*
 - Version d'Android testée : Android 14 (One UI 6)
 - Taille d’écran cible : 6.2 pouces
 
 
-2. Rapport d'avancement
+#** 2. Rapport d'avancement**
 
-Ce qui a été implémenté : 
+*Ce qui a été implémenté : *
 - Écran d'ouverture du jeu (starting)
 - Écran d'accueil avec navigation
 - Écran des paramètres de l'application
@@ -26,10 +26,10 @@ Ce qui a été implémenté :
 - Écran de victoire avec redirection
 
 
-Ce qui reste à faire :
+*Ce qui reste à faire :*
 
 
-3. Modifications apportées
+#** 3. Modifications apportées**
 
 
 
