@@ -27,7 +27,10 @@
 
 
 *Ce qui reste à faire :*
-
+- Implémentation de la logique des pages et fonctionnalité de chaque page
+- Amélioration des animations et de l'interface
+- Implémentation de la base de données Firebase
+- Déploiement de l'application
 
 # **3. Modifications apportées**
 
