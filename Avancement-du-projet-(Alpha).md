@@ -1,5 +1,3 @@
-Welcome to the 8INF865H2025-Projet-ACS_SA wiki!
-
 1. Informations sur l'environnement et l'application
 
 - Appareil utilisé : Samsung Galaxy S10+
