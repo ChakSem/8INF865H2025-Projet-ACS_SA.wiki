@@ -31,6 +31,7 @@
 - Amélioration des animations et de l'interface
 - Implémentation de la base de données Firebase
 - Déploiement de l'application
+- Optimiser la structure des classes pour une récupération plus efficace des données (ex. : une classe Player contenant Nom, Photo, Rôle et Mot Secret)
 
 # **3. Modifications apportées**
 
