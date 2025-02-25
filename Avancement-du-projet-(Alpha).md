@@ -12,6 +12,19 @@ Appareil utilisé : Samsung Galaxy S21
 2. Rapport d'avancement
 
 Ce qui a été implémenté : 
+- Écran d'ouverture du jeu (starting)
+- Écran d'accueil avec navigation
+- Écran des paramètres de l'application
+- Écran des règles du jeu avec un système de Swipe vers la droite ou gauche
+- Écran de configuration du jeu
+- Écran d'introduction du jeu
+- Écran du choix des ballons
+- Écran de création d'un joueur avec photo et nom
+- Écran de découverte du mot
+- Écran du jeu (plateau)
+- Écran de vote avec sélection du joueur à éliminer
+- Écran de victoire avec redirection
+
 
 Ce qui reste à faire :
 
