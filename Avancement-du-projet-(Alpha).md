@@ -1,4 +1,4 @@
-#** 1. Informations sur l'environnement et l'application**
+#**1. Informations sur l'environnement et l'application**
 
 *Appareil utilisé : Samsung Galaxy S10+*
 - Version d'Android testée : Android 12 (One UI 4.1)
