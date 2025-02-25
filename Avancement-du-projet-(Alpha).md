@@ -34,6 +34,7 @@
 
 # **3. Modifications apportées**
 
+À ce stade du projet, nous sommes restés fidèles à notre concept initial. Aucune modification majeure ou mineure n'a été apportée.
 
 
 
