@@ -11,6 +11,7 @@ Appareil utilisé : Samsung Galaxy S21
 2. Rapport d'avancement
 
 Ce qui a été implémenté :
+
 Ce qui reste à faire :
 
 3. Modifications apportées
