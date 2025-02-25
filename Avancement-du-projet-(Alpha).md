@@ -9,9 +9,9 @@
 - Taille d’écran cible : 6.2 pouces
 
 
-#** 2. Rapport d'avancement**
+# **2. Rapport d'avancement**
 
-*Ce qui a été implémenté : *
+*Ce qui a été implémenté :*
 - Écran d'ouverture du jeu (starting)
 - Écran d'accueil avec navigation
 - Écran des paramètres de l'application
@@ -29,7 +29,7 @@
 *Ce qui reste à faire :*
 
 
-#** 3. Modifications apportées**
+# **3. Modifications apportées**
 
 
 
