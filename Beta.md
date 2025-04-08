@@ -1,6 +1,6 @@
-Rapport d'avancement
+# **1. Rapport d'avancement**
 
-Ce qui a été réalisé :
+*Ce qui a été réalisé :*
 
 - Création de l’écran principal avec navigation entre les différentes phases du jeu.
 - Intégration des fonctionnalités de musique (intro, salon, jeu, victoire).
@@ -10,9 +10,14 @@ Ce qui a été réalisé :
 - Développement du MusicPlayerManager pour centraliser la gestion de la musique.
 - Composants UI (Dialogues, boutons, transitions, icônes...).
 
-Ce qu’il reste à faire :
+*Ce qu’il reste à faire :*
 
 - Optimiser la navigation et corriger quelques transitions visuelles.
 - Utilisation de Firebase Firestore
 - Ajouter des tests.
 - Faire une passe finale sur l’UX/UI et la cohérence visuelle.
+
+# **3. Changements de direction apportés**
+
+À ce stade du projet, nous sommes restés fidèles à notre concept initial. Aucune modification majeure ou mineure n'a été apportée.
+
