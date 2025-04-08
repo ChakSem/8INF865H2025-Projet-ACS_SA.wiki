@@ -19,6 +19,7 @@
 - Faire une passe finale sur l’UX/UI et la cohérence visuelle.
 - Déploiement de l'application.
 - Régler quelques détails concernant la logique du jeu : 
+
   - Quand on relance l'appli et que la partie et terminée, on ne demande pas de continuer la partie.
   - Si dans la partie il reste 1 titulaire et 1 remplaçant/footix -> les titulaires perdent et le remplaçant/footix gagne.
   - Faire l'ordre de passage des joueurs.
