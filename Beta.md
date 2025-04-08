@@ -6,6 +6,10 @@
 - Intégration des fonctionnalités de musique (intro, salon, jeu, victoire).
 - Développement du MusicPlayerManager pour centraliser la gestion de la musique.
 - Système de sélection et d’affichage du mot secret par joueur.
+- Création de la configuration de la partie (nombre de joueurs, rôle aléatoire, etc.).
+- Création des joueurs avec saisie du nom, ajout de l'avatar, et attribution automatique des mots secrets.
+- Mise en place d’un système de vote pour éliminer les joueurs.
+- Page d’annonce des gagnants selon le résultat de la partie.
 - Implémentation d’une logique de reset partiel du jeu avec DataStore.
 - Composants UI (Dialogues, boutons, transitions, icônes...).
 - Implémentation du thème sombre dans toutes les pages du jeu.
