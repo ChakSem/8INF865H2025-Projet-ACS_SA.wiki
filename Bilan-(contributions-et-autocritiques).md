@@ -11,6 +11,9 @@ En tant que passionnés de football, nous avons naturellement choisi de dévelop
 
 *Alaâ CHAKORI SEMMANE :* 
 
+Mon expérience initiale en développement mobile était quasiment nulle. Avant ce projet, je n’avais jamais utilisé Android Studio ni exploré Jetpack Compose. Cependant, je savais que Kotlin était le langage de référence pour le développement Android moderne, ce qui a éveillé ma curiosité dès le début du cours.
+
+Heureusement, j'avais des solides bases en Java qui m’ont grandement aidé lors de l’apprentissage de Kotlin. Grâce aux nombreuses similarités entre les deux langages, j’ai rapidement pu assimiler la syntaxe, les paradigmes de programmation orientée objet et les fonctionnalités propres à Kotlin, comme les fonctions d’extension, les lambdas ou encore la gestion de la nullabilité.
 
 # **2. Contributions**
 
@@ -31,6 +34,11 @@ Pour la répartition des tâches, nous avons globalement fait en sorte de se div
 
 *Alaâ CHAKORI SEMMANE :* 
 
+Au fil du cours, j’ai eu l’opportunité de me familiariser avec l’environnement de développement Android Studio, ainsi qu’avec Jetpack Compose, un outil moderne et puissant pour concevoir des interfaces utilisateur intuitives et réactives. J’ai appris à structurer des écrans dynamiques, à gérer la navigation fluide entre les différentes pages de l'application grâce à NavController, et à utiliser DataStore pour la persistance des données, ce qui m’a permis d’assurer une conservation fiable des informations même après fermeture de l’application.
+
+La gestion des ressources multimédia a également été une dimension nouvelle pour moi : j’ai découvert comment intégrer et manipuler des éléments visuels comme les images et icônes (notamment via les bibliothèques Google Fonts et Material Icons), ainsi que des fichiers audio pour enrichir l’expérience utilisateur.
+
+Dans le cadre du projet , je me suis principalement concentré sur le développement de la logique de jeu. J’ai veillé à ce que les règles soient correctement implémentées et que le déroulement du jeu reste cohérent et fluide pour les utilisateurs.Il y aussi sur la partie liée gestion des données relatives aux joueurs, en m’assurant de leur bon enregistrement, de leur mise à jour, et de leur affichage en temps réel.
 
 # **3. Autocritiques**
 
@@ -45,10 +53,8 @@ Cela dit, nous sommes satisfaits de notre collaboration. La répartition des tâ
 
 *Alaâ CHAKORI SEMMANE :* 
 
+L’une des fonctionnalités que nous aurions vraiment aimé implémenter est l’intégration de Firebase. Cela aurait permis d’ajouter une dimension en ligne à l’application, avec des règles plus complexes, du pré-filtrage selon les préférences des utilisateurs, et des données enrichies comme des profils de clubs, d'entraîneurs, etc. Cela aurait offert une expérience bien plus personnalisée.
 
+Sur le plan technique, nous aurions également pu nous inspirer davantage des jeux populaires actuels, pour y intégrer des fonctionnalités modernes et familières pour les utilisateurs : gestion de profils, récompenses, classements, etc. Cela aurait permis de renforcer l'engagement et de rendre l'application plus professionnelle et aboutie.
 
-
-
-
-
-
+nous sommes très satisfaits de notre travail d’équipe. La répartition des tâches s’est faite naturellement et notre communication a toujours été fluide. Cela nous a permis d’avancer efficacement tout au long du projet, et d’atteindre un résultat dont nous sommes fiers.
